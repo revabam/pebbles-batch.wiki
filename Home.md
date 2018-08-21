@@ -4,7 +4,7 @@ The Batch Service application for the Pebbles Microservice Ecosystem. Provides a
 
 ## End Points
 
-##GET 
+## GET 
 /batches Gets all of the Batch objects in the database.
 
 GET /batches/{id} Gets a single Batch object with the specified ID.
