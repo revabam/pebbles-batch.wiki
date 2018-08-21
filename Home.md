@@ -3,7 +3,9 @@
 The Batch Service application for the Pebbles Microservice Ecosystem. Provides an API for viewing, editing, and adding to the Batch tables. Batches have an id, name, start date, end date, and a single batch is associated with a calendar curriculum and a trainer.  
 
 ## End Points
-GET /batches Gets all of the Batch objects in the database.
+
+###GET 
+/batches Gets all of the Batch objects in the database.
 
 GET /batches/{id} Gets a single Batch object with the specified ID.
 
