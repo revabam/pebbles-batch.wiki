@@ -1,6 +1,6 @@
 
 
-BatchService 
+BatchService <br>
 ** This method will return all the batches in the database
 
 Function: findAll()
